@@ -18,7 +18,7 @@ The saved CSV contains 44 price and return records: 22 for Apple (AAPL) and 22 f
 | Daily-return standard deviation | 4.83% | 3.16% |
 | Closing-price index on last date (start = 100) | 91.52 | 93.10 |
 
-![Indexed Apple and SPY closing prices](charts/market-comparison.png)
+![Indexed Apple and SPY closing prices](market-comparison.png)
 
 Apple's daily returns were more variable than SPY's during this sample. The daily returns had a correlation of 0.953, indicating that the assets generally moved together over this short period. Apple rose 15.33% on April 9 and fell 9.25% on April 3. These observations describe the selected period; they are not evidence of a long-term risk or return advantage.
 
