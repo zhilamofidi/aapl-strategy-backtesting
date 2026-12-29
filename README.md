@@ -55,7 +55,7 @@ The December 2026 data review reconstructed a like-for-like three-day comparison
 | Apr 21, 2025 | −1.9393% | −1.9393% |
 | **Compounded total** | **−4.44%** | **−0.57%** |
 
-![Matched three-day strategy and buy-and-hold returns](charts/matched-backtest.png)
+![Matched three-day strategy and buy-and-hold returns](matched-backtest.png)
 
 The strategy lost 0.57%, while holding Apple through the same three days lost 4.44%. The difference was 3.87 percentage points. The smaller loss is an observation from this historical exercise, not evidence of a repeatable trading advantage.
 
